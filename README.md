@@ -7,10 +7,10 @@
 ---
 
 ### 🚀 About Me
-- Strong interest in **backend & web development**
+- Interested in **web & backend development**
 - Enjoy solving problems and working with databases
-- Currently focused on **Python, PHP, and MySQL**
-- Building projects to prepare for **internships & real-world work**
+- Focused on **Python, PHP, JavaScript, and MySQL**
+- Actively building projects for **internships & practical experience**
 
 ---
 
@@ -19,14 +19,16 @@
 **Languages & Tools**
 - 🐍 Python
 - 🐘 PHP
+- 🟨 JavaScript
 - 🗄️ MySQL
 - 🌐 HTML & CSS
 - 🔧 Git & GitHub
 
 **Badges**
-  
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -37,10 +39,11 @@
 ### 📌 Projects (Student Level)
 > *(Add links as you build them)*
 
-- 🧮 **Python Calculator** – basic CLI calculator  
-- 📋 **Student Management System** – PHP + MySQL CRUD app  
+- 🧮 **JavaScript Calculator** – DOM manipulation & events  
+- ✅ **To-Do List App** – JavaScript + LocalStorage  
+- 📋 **Student Management System** – PHP + MySQL CRUD  
 - 🔐 **Login & Registration System** – PHP, MySQL, authentication  
-- 🌐 **Personal Portfolio Website** – HTML & CSS  
+- 🌐 **Portfolio Website** – HTML, CSS & JavaScript  
 
 ---
 
@@ -50,9 +53,9 @@
 ---
 
 ### 🎯 Goals
-- Build strong **backend development skills**
-- Create meaningful **database-driven projects**
-- Prepare for **internships & junior developer roles**
+- Master **JavaScript fundamentals & DOM**
+- Build interactive web applications
+- Learn modern frameworks in the future
 
 ---
 
