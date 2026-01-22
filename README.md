@@ -1,6 +1,6 @@
 ## Hi 👋 I'm Prubirt
 
-🎓 Student  
+🎓 IT Student  
 💻 Learning programming and technology  
 🌱 Currently exploring new skills and tools  
 
@@ -14,8 +14,25 @@
 
 ---
 
+### 🛠️ Tech Stack
+- 🐍 Python
+- 🐘 PHP
+- 🗄️ MySQL
+- 🌐 HTML & CSS
+- 🔧 Git & GitHub
+
+---
+
+
 ### 📊 GitHub Stats
 ![Prubirt's GitHub stats](https://github-readme-stats.vercel.app/api?username=prubirt&show_icons=true&theme=default)
+
+---
+
+### 🎯 Goals
+- Build real-world projects
+- Improve problem-solving skills
+- Learn new programming languages
 
 ---
 
