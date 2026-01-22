@@ -37,7 +37,6 @@
 ---
 
 ### 📌 Projects (Student Level)
-> *(Add links as you build them)*
 
 - 🧮 **JavaScript Calculator** – DOM manipulation & events  
 - ✅ **To-Do List App** – JavaScript + LocalStorage  
